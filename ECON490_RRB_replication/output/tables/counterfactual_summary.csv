@@ -1,0 +1,12 @@
+,value
+Extra RRB par by May 2025 (C$ bn),2.3
+"S actual, 2 May 2025",3.042
+"S counterfactual, 2 May 2025",3.066
+Gap in S,0.025
+Gap as % of S,0.811
+"RRB part of S, 2 May 2025",0.344
+Gap as % of the RRB part of S,7.161
+Long debt (10+ yrs incl. RRBs) at the event (C$ bn),240.202
+Extra RRB par as % of long debt,0.958
+Scaling 1: QE (-84 bp for ~20% shorter maturity) -> bp,3.405
+Scaling 2: U.S. buybacks (65 bp for 10% of long debt) -> bp,6.224

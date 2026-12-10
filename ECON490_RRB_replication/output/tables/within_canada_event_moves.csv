@@ -1,0 +1,10 @@
+series,change_1d_bp,placebo_p_1d,sd_daily_bp,change_2d_bp,placebo_p_2d
+2-year yield,8.0,0.158,5.78,13.0,0.115
+5-year yield,8.0,0.182,6.07,18.0,0.05
+10-year yield,10.0,0.113,6.0,20.0,0.031
+30-year yield,11.0,0.049,5.28,23.0,0.006
+RRB real yield,5.0,0.309,4.9,15.0,0.041
+Long breakeven (nominal - RRB),6.0,0.018,2.25,8.0,0.023
+10y - 2y spread,2.0,0.631,3.61,7.0,0.159
+30y - 2y spread,3.0,0.502,4.75,10.0,0.127
+30y - 10y spread,1.0,0.748,2.48,3.0,0.356

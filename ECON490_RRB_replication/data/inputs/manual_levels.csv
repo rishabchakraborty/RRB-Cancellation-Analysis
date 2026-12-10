@@ -1,0 +1,5 @@
+isin,kind,maturity,coupon,level_mn,source
+CA135087TZ75,nominal,2021-03-15,10.5,567,"Pre-1998 bond with no Valet auction/buyback record; par backed out of the drop in Bank of Canada table G6 (domestic marketable bonds) at its maturity"
+CA135087UE28,nominal,2021-06-01,9.75,285,"Pre-1998 bond with no Valet record; par backed out of table G6 at maturity"
+RRB_4.25_2021-12-01,rrb,2021-12-01,4.25,5175,"4.25% Real Return Bond due 1 Dec 2021 (issued 1991; auctions predate Valet); par backed out of table G6 at maturity"
+CA135087UM44,nominal,2022-06-01,9.25,206,"Pre-1998 bond with no Valet record; par backed out of table G6 at maturity"

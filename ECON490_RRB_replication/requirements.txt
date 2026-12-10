@@ -1,0 +1,8 @@
+# Tested with: pandas 3.0.5, numpy 2.5.3, matplotlib 3.11.2, statsmodels 0.15.0, pyarrow 26.0.1 (Python 3.13)
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+statsmodels>=0.14
+pyarrow>=14
+notebook
+requests   # only needed for the optional fresh download (Step 0.1)
